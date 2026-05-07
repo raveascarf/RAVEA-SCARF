@@ -598,7 +598,7 @@
                     this.textContent = 'Tambah ke Keranjang';
                     this.style.background = '';
                 }, 2000);
-            });
+            })
         });
 
         // Navbar scroll effect
